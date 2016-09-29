@@ -44,3 +44,5 @@ Click the "Auto" or "Tele", depending on the Match Portion you are in
 # **Audience Display Preview**
 
 ![Audience Display Display](http://projects.feragroup.com/audiencedisplay.PNG)
+
+Note:  The largest Count the Audience Display will be 99 for Auto and 999 for Tele
