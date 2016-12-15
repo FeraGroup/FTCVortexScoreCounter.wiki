@@ -106,7 +106,7 @@ Preview of Audience Display
 
 # **Main Goal UI**
 
-![Main UI Preview](http://projects.feragroup.com/FTC-2016-Score/mainui.png)
+![Main UI Preview](http://projects.feragroup.com/FTC-2016-Score/mainui.PNG)
 
 Match Timer shows the current time
 
