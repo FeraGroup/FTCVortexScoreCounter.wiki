@@ -5,7 +5,7 @@ Please download and install the following Third Party Programs (if not already i
 ###[Java 8 or Later](https://www.java.com/en/download/)
  * On the Java download page, click “Free Java Download”.
 
- ![Free Java Download](http://projects.feragroup.com/FTC-2016-Score/freejava.png)
+![Free Java Download](http://projects.feragroup.com/FTC-2016-Score/freejava.png)
 
  * On the Java download page, click “Agree and Start Free Download”.
 
