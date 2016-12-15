@@ -19,10 +19,15 @@ Please download and install the following Third Party Programs: (if not previous
  * Follow the onscreen instructions to install the drivers. 
 
 ##Hardware
-Please also have the following hardware in addition to the Laptop (per field)
+This program was designed to be run on a Windows laptop with 4 Logitech F310 gamepads connected to the laptop through USB powered hubs.
+
+Please make sure to have the following hardware (per field)
+* Laptop with Microsoft Windows
+* 4 Logitech F310 gamepad controllers (with switches set to "X" mode)
 * 2 USB Extension Cables (Up to 15 Feet)
 * 2 Powered USB Hubs
-* An External Monitor for Displaying the Counts
+* An External Monitor for Displaying the Goal Counts
+* Amplified Speakers (for audio cues during the match)
 * Optional VGA Splitter
 * Optional Projector
 
