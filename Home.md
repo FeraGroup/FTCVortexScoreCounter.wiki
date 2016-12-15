@@ -30,7 +30,7 @@ Please also have the following hardware in addition to the Laptop (per field)
 # **Download**
 [Go to GitHub to download the Latest Release.](https://github.com/FeraGroup/FTCVortexScoreCounter/releases)
 
-Under the Latest Release download FTC_Goal_Counter-\<VER\>.zip where "\<VER>\" is the Version number of the release you would like
+Under the Latest Release download FTC_Goal_Counter-\<VER\>.zip where \<VER\> is the Version number of the release you would like
 
 ![GitHub Download Page](http://projects.feragroup.com/FTC-2016-Score/Version.png)
 
