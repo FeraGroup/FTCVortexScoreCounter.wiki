@@ -4,11 +4,11 @@ This program has been tested and works with Windows 7 or Later.
 For use with 4 Logitech F310 gamepads.
 Please download and install the following Third Party Programs: (if not previously installed)
 ###[Java 8 or Later](https://www.java.com/en/download/)
- * On the Java download page at the Oracle website, click “Free Java Download”.
+ * On the Java download page, click “Free Java Download”.
 
 ![Free Java Download](http://projects.feragroup.com/FTC-2016-Score/freejava.png)
 
- * On the Java download page at the Oracle website, click “Agree and Start Free Download”.
+ * On the Java download page, click “Agree and Start Free Download”.
 
 ![Agree and Start Free Download](http://projects.feragroup.com/FTC-2016-Score/agreestart.png)
    
