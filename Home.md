@@ -8,10 +8,12 @@ Please download and install the following Third Party Programs: (if not previous
 
 ![Free Java Download](http://projects.feragroup.com/FTC-2016-Score/freejava.png)
 
+*
  * Click “Agree and Start Free Download”.
 
 ![Agree and Start Free Download](http://projects.feragroup.com/FTC-2016-Score/agreestart.png)
-   
+
+*   
  * Run the downloaded .exe file.
  * Follow the onscreen instructions to install Java.
 
