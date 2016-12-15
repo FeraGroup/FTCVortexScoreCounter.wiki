@@ -50,7 +50,7 @@ Select a Location to Extract the Files, usually in a New Folder on the Desktop
 
 Plug in the Extension Cables into the laptop and at the field corners plug in the POWERED USB hubs if applicable.
 
-Plug the controllers into the USB Hubs (make sure to plug in ALL of the controllers that you want to use)
+Plug the controllers into the USB Hubs (make sure to plug in ALL of the controllers that you want to use).
 
 Connect an external Monitor and/or Projector to display the counts, use the VGA splitter if need.
 
