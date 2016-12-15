@@ -1,7 +1,7 @@
 # **Requirements**
 ## Software
 This program has been tested and works with Windows 7 or Later.
-Please download and install the following Third Party Programs: (if not previously installed)
+Please download and install the following Third Party Programs (if not already installed):
 ###[Java 8 or Later](https://www.java.com/en/download/)
  * On the Java download page, click “Free Java Download”.
 
